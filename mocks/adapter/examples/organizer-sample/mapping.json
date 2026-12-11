@@ -1,0 +1,25 @@
+{
+  "_comment": "Rehearsal of Day 1: a made-up organizer format (citizens.csv, villages.csv) mapped onto our schema. All people are fake.",
+  "_tables": { "citizens": "persons", "villages": "gazetteer" },
+  "_values": {
+    "persons.gender": { "Male": "M", "Female": "F" },
+    "persons.status": { "Alive": "ALIVE", "Deceased": "DECEASED" }
+  },
+  "gazetteer": { "code": "code", "type": "level", "name_kh": "nameKh", "name_en": "nameEn", "parent": "parentCode" },
+  "persons": {
+    "nid": "idNumber",
+    "khmer_given": "firstNameKh",
+    "khmer_family": "lastNameKh",
+    "latin_given": "firstNameEn",
+    "latin_family": "lastNameEn",
+    "sex": "gender",
+    "birth_date": "dob",
+    "birth_village": "birthVillageCode",
+    "marital": "maritalStatus",
+    "life_status": "status",
+    "address_village": "villageCode",
+    "house_no": "houseNo",
+    "street": "street",
+    "relation": "relationshipToHead"
+  }
+}

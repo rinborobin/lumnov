@@ -1,0 +1,9 @@
+nid,khmer_given,khmer_family,latin_given,latin_family,sex,birth_date,birth_village,marital,life_status,address_village,house_no,street,relation,phone
+20733101,បូរ៉ា,ហេង,Bora,Heng,Male,03/02/1975,12040101,Married,Alive,12040101,21,St. 516,Head,012 111 222
+20733102,ស្រីនាង,ឈឹម,Sreyneang,Chhim,Female,19/08/1978,12040101,Married,Alive,12040101,21,St. 516,Spouse,012 111 223
+20733103,វិចិត្រ,ហេង,Vichet,Heng,Male,07/12/2004,12040101,Single,Alive,12040101,21,St. 516,Child,
+20733104,ម៉ាលី,សួន,Maly,Suon,Female,25/05/1996,12040102,Single,Alive,12040102,"5A, Borey Rose",,Head,097 555 000
+20733105,ចន្ថា,ពៅ,Chantha,Pov,Female,1988-04-11,12040102,Divorced,Alive,12049999,3,,Head,
+20733106,សុខា,លី,Sokha,Ly,Male,14/14/1990,12040101,Single,Alive,12040101,9,,Head,
+20733107,,ទេព,Rithy,Tep,Male,02/01/1985,12040101,Single,Alive,12040101,11,,Head,
+20733108,សំណាង,ឡុង,Samnang,Long,Male,30/09/1950,12040101,Widowed,Deceased,12040101,21,St. 516,Relative,

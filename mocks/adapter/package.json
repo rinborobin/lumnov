@@ -1,0 +1,16 @@
+{
+  "name": "@lumnov/adapter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Loads data files (JSON or CSV) into gdi-hub, renaming fields with mapping.json.",
+  "type": "module",
+  "bin": {
+    "lumnov-import": "import.js"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}

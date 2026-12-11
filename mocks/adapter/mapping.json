@@ -1,0 +1,62 @@
+{
+  "_comment": "Their field name -> our field name, per table. Identity for now: change the left side when the organizer data arrives. Optional: _tables maps their file/table names to ours, _values maps their values to ours, e.g. { \"persons.gender\": { \"Male\": \"M\" } }. Person address fields (villageCode, houseNo, street, tenure, relationshipToHead, fromDate) are only used to generate households when the data has none.",
+  "_tables": {},
+  "_values": {},
+  "gazetteer": {
+    "code": "code",
+    "level": "level",
+    "nameKh": "nameKh",
+    "nameEn": "nameEn",
+    "parentCode": "parentCode"
+  },
+  "persons": {
+    "idNumber": "idNumber",
+    "kidc": "kidc",
+    "firstNameKh": "firstNameKh",
+    "lastNameKh": "lastNameKh",
+    "firstNameEn": "firstNameEn",
+    "lastNameEn": "lastNameEn",
+    "gender": "gender",
+    "dob": "dob",
+    "birthVillageCode": "birthVillageCode",
+    "maritalStatus": "maritalStatus",
+    "status": "status",
+    "villageCode": "villageCode",
+    "houseNo": "houseNo",
+    "street": "street",
+    "tenure": "tenure",
+    "relationshipToHead": "relationshipToHead",
+    "fromDate": "fromDate"
+  },
+  "id_cards": {
+    "idNumber": "idNumber",
+    "issuedDate": "issuedDate",
+    "expiredDate": "expiredDate",
+    "status": "status"
+  },
+  "civil_records": {
+    "recordNo": "recordNo",
+    "type": "type",
+    "personIdNumber": "personIdNumber",
+    "spouseIdNumber": "spouseIdNumber",
+    "eventDate": "eventDate",
+    "villageCode": "villageCode"
+  },
+  "households": {
+    "householdId": "householdId",
+    "residenceBookNo": "residenceBookNo",
+    "villageCode": "villageCode",
+    "houseNo": "houseNo",
+    "street": "street",
+    "tenure": "tenure",
+    "status": "status",
+    "generated": "generated"
+  },
+  "household_members": {
+    "householdId": "householdId",
+    "idNumber": "idNumber",
+    "relationshipToHead": "relationshipToHead",
+    "fromDate": "fromDate",
+    "toDate": "toDate"
+  }
+}

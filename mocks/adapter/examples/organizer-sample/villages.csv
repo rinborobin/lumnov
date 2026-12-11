@@ -1,0 +1,6 @@
+code,type,name_kh,name_en,parent
+12,Province,រាជធានីភ្នំពេញ,Phnom Penh,
+1204,District,ខណ្ឌទួលគោក,Tuol Kouk,12
+120401,Commune,សង្កាត់ផ្សារដេប៉ូទី១,Phsar Depou Ti Muoy,1204
+12040101,Village,ភូមិ១,Phum 1,120401
+12040102,Village,ភូមិ២,Phum 2,120401
