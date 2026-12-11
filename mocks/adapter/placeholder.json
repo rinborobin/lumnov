@@ -1,0 +1,63 @@
+{
+  "_comment": "Development data. All people, ID numbers, record numbers and addresses are fake. Place codes follow the NCDD format (province 2, district 4, commune 6, village 8 digits) but are not checked against the official gazetteer.",
+  "gazetteer": [
+    { "code": "12", "level": "PROVINCE", "nameKh": "រាជធានីភ្នំពេញ", "nameEn": "Phnom Penh", "parentCode": null },
+    { "code": "1201", "level": "DISTRICT", "nameKh": "ខណ្ឌចំការមន", "nameEn": "Chamkar Mon", "parentCode": "12" },
+    { "code": "120101", "level": "COMMUNE", "nameKh": "សង្កាត់ទន្លេបាសាក់", "nameEn": "Tonle Basak", "parentCode": "1201" },
+    { "code": "12010101", "level": "VILLAGE", "nameKh": "ភូមិ១", "nameEn": "Phum 1", "parentCode": "120101" },
+    { "code": "12010102", "level": "VILLAGE", "nameKh": "ភូមិ២", "nameEn": "Phum 2", "parentCode": "120101" },
+    { "code": "1204", "level": "DISTRICT", "nameKh": "ខណ្ឌទួលគោក", "nameEn": "Tuol Kouk", "parentCode": "12" },
+    { "code": "120401", "level": "COMMUNE", "nameKh": "សង្កាត់ផ្សារដេប៉ូទី១", "nameEn": "Phsar Depou Ti Muoy", "parentCode": "1204" },
+    { "code": "12040101", "level": "VILLAGE", "nameKh": "ភូមិ១", "nameEn": "Phum 1", "parentCode": "120401" },
+    { "code": "12040102", "level": "VILLAGE", "nameKh": "ភូមិ២", "nameEn": "Phum 2", "parentCode": "120401" },
+    { "code": "14", "level": "PROVINCE", "nameKh": "ខេត្តព្រៃវែង", "nameEn": "Prey Veng", "parentCode": null },
+    { "code": "1410", "level": "DISTRICT", "nameKh": "ក្រុងព្រៃវែង", "nameEn": "Prey Veng Municipality", "parentCode": "14" },
+    { "code": "141001", "level": "COMMUNE", "nameKh": "សង្កាត់កំពង់លាវ", "nameEn": "Kampong Leav", "parentCode": "1410" },
+    { "code": "14100101", "level": "VILLAGE", "nameKh": "ភូមិទី១", "nameEn": "Phum Ti Muoy", "parentCode": "141001" }
+  ],
+  "persons": [
+    { "idNumber": "010682101", "kidc": null, "firstNameKh": "វុទ្ធី", "lastNameKh": "ចាន់", "firstNameEn": "VUTHY", "lastNameEn": "CHAN", "gender": "M", "dob": "1968-04-12", "birthVillageCode": "14100101", "maritalStatus": "MARRIED", "status": "ALIVE" },
+    { "idNumber": "010682102", "kidc": null, "firstNameKh": "ស្រីមុំ", "lastNameKh": "មាស", "firstNameEn": "SREYMOM", "lastNameEn": "MEAS", "gender": "F", "dob": "1971-09-03", "birthVillageCode": "14100101", "maritalStatus": "MARRIED", "status": "ALIVE" },
+    { "idNumber": "010682723", "kidc": null, "firstNameKh": "សុភា", "lastNameKh": "ចាន់", "firstNameEn": "SOPHEA", "lastNameEn": "CHAN", "gender": "F", "dob": "1999-06-15", "birthVillageCode": "14100101", "maritalStatus": "SINGLE", "status": "ALIVE" },
+    { "idNumber": "010682724", "kidc": null, "firstNameKh": "ដារ៉ា", "lastNameKh": "ចាន់", "firstNameEn": "DARA", "lastNameEn": "CHAN", "gender": "M", "dob": "2003-11-20", "birthVillageCode": "14100101", "maritalStatus": "SINGLE", "status": "ALIVE" },
+    { "idNumber": "010680001", "kidc": null, "firstNameKh": "ហេង", "lastNameKh": "ចាន់", "firstNameEn": "HENG", "lastNameEn": "CHAN", "gender": "M", "dob": "1940-02-01", "birthVillageCode": "14100101", "maritalStatus": "WIDOWED", "status": "DECEASED" },
+    { "idNumber": "020451301", "kidc": null, "firstNameKh": "រដ្ឋា", "lastNameKh": "កែវ", "firstNameEn": "RATHA", "lastNameEn": "KEO", "gender": "M", "dob": "1980-01-25", "birthVillageCode": "12040101", "maritalStatus": "MARRIED", "status": "ALIVE" },
+    { "idNumber": "020451302", "kidc": null, "firstNameKh": "ចន្ធូ", "lastNameKh": "លឹម", "firstNameEn": "CHANTHOU", "lastNameEn": "LIM", "gender": "F", "dob": "1983-07-08", "birthVillageCode": "12010101", "maritalStatus": "MARRIED", "status": "ALIVE" },
+    { "idNumber": "020451303", "kidc": null, "firstNameKh": "បុប្ផា", "lastNameKh": "កែវ", "firstNameEn": "BOPHA", "lastNameEn": "KEO", "gender": "F", "dob": "2010-05-30", "birthVillageCode": "12040101", "maritalStatus": "SINGLE", "status": "ALIVE" },
+    { "idNumber": "030927455", "kidc": null, "firstNameKh": "ពិសិដ្ឋ", "lastNameKh": "សុខ", "firstNameEn": "PISETH", "lastNameEn": "SOK", "gender": "M", "dob": "1990-12-02", "birthVillageCode": "14100101", "maritalStatus": "SINGLE", "status": "ALIVE" }
+  ],
+  "id_cards": [
+    { "idNumber": "010682101", "issuedDate": "2019-03-01", "expiredDate": "2029-03-01", "status": "ACTIVE" },
+    { "idNumber": "010682102", "issuedDate": "2018-06-10", "expiredDate": "2028-06-10", "status": "ACTIVE" },
+    { "idNumber": "010682723", "issuedDate": "2020-02-14", "expiredDate": "2030-02-14", "status": "ACTIVE" },
+    { "idNumber": "010682724", "issuedDate": "2022-01-05", "expiredDate": "2032-01-05", "status": "ACTIVE" },
+    { "idNumber": "020451301", "issuedDate": "2021-09-09", "expiredDate": "2031-09-09", "status": "ACTIVE" },
+    { "idNumber": "020451302", "issuedDate": "2014-04-20", "expiredDate": "2024-04-20", "status": "EXPIRED" },
+    { "idNumber": "020451303", "issuedDate": "2026-06-01", "expiredDate": "2036-06-01", "status": "ACTIVE" },
+    { "idNumber": "030927455", "issuedDate": "2017-11-11", "expiredDate": "2027-11-11", "status": "ACTIVE" }
+  ],
+  "civil_records": [
+    { "recordNo": "MR-1995-000088", "type": "MARRIAGE", "personIdNumber": "010682101", "spouseIdNumber": "010682102", "eventDate": "1995-02-20", "villageCode": "14100101" },
+    { "recordNo": "BR-1999-000415", "type": "BIRTH", "personIdNumber": "010682723", "spouseIdNumber": null, "eventDate": "1999-06-15", "villageCode": "14100101" },
+    { "recordNo": "BR-2003-000972", "type": "BIRTH", "personIdNumber": "010682724", "spouseIdNumber": null, "eventDate": "2003-11-20", "villageCode": "14100101" },
+    { "recordNo": "MR-2008-001204", "type": "MARRIAGE", "personIdNumber": "020451301", "spouseIdNumber": "020451302", "eventDate": "2008-12-05", "villageCode": "12040101" },
+    { "recordNo": "BR-2010-003317", "type": "BIRTH", "personIdNumber": "020451303", "spouseIdNumber": null, "eventDate": "2010-05-30", "villageCode": "12040101" },
+    { "recordNo": "DR-2021-000310", "type": "DEATH", "personIdNumber": "010680001", "spouseIdNumber": null, "eventDate": "2021-08-14", "villageCode": "14100101" }
+  ],
+  "households": [
+    { "householdId": "HH-000001", "residenceBookNo": "RB-1410-000123", "villageCode": "14100101", "houseNo": "12", "street": null, "tenure": "OWNER", "status": "ACTIVE" },
+    { "householdId": "HH-000002", "residenceBookNo": "RB-1204-004567", "villageCode": "12040101", "houseNo": "45B", "street": "St. 516", "tenure": "OWNER", "status": "ACTIVE" },
+    { "householdId": "HH-000003", "residenceBookNo": "RB-1201-007890", "villageCode": "12010101", "houseNo": "7", "street": "St. 308", "tenure": "RENTER", "status": "ACTIVE" }
+  ],
+  "household_members": [
+    { "householdId": "HH-000001", "idNumber": "010682101", "relationshipToHead": "HEAD", "fromDate": "1995-03-01", "toDate": null },
+    { "householdId": "HH-000001", "idNumber": "010682102", "relationshipToHead": "SPOUSE", "fromDate": "1995-03-01", "toDate": null },
+    { "householdId": "HH-000001", "idNumber": "010682723", "relationshipToHead": "CHILD", "fromDate": "1999-06-15", "toDate": null },
+    { "householdId": "HH-000001", "idNumber": "010682724", "relationshipToHead": "CHILD", "fromDate": "2003-11-20", "toDate": null },
+    { "householdId": "HH-000001", "idNumber": "010680001", "relationshipToHead": "RELATIVE", "fromDate": "2005-01-10", "toDate": "2021-08-14" },
+    { "householdId": "HH-000002", "idNumber": "020451301", "relationshipToHead": "HEAD", "fromDate": "2009-01-15", "toDate": null },
+    { "householdId": "HH-000002", "idNumber": "020451302", "relationshipToHead": "SPOUSE", "fromDate": "2009-01-15", "toDate": null },
+    { "householdId": "HH-000002", "idNumber": "020451303", "relationshipToHead": "CHILD", "fromDate": "2010-05-30", "toDate": null },
+    { "householdId": "HH-000003", "idNumber": "030927455", "relationshipToHead": "HEAD", "fromDate": "2020-07-01", "toDate": null }
+  ]
+}
