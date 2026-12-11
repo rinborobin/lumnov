@@ -1,0 +1,21 @@
+node_modules/
+.env
+coverage/
+npm-debug.log*
+
+# SQLite databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Organizer data: never commit
+mocks/adapter/data/*
+!mocks/adapter/data/.gitkeep
+
+# OS
+.DS_Store
+
+# Build output
+dist/

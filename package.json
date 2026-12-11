@@ -1,0 +1,30 @@
+{
+  "name": "lumnov",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CamDX Hackathon 2026 prototype: one-time residence update, records exchanged through a CamDX-style gateway.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "mocks/*",
+    "services/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n gateway,gdi-hub,transfer,web -c cyan,green,yellow,magenta \"npm run dev -w mocks/camdx-gateway\" \"npm run dev -w mocks/gdi-hub\" \"npm run dev -w services/transfer\" \"npm run dev -w apps/web\"",
+    "dev:mocks": "concurrently -n gateway,gdi-hub -c cyan,green \"npm run dev -w mocks/camdx-gateway -- --no-consent\" \"npm run dev -w mocks/gdi-hub\"",
+    "test": "vitest run --passWithNoTests",
+    "import": "node mocks/adapter/import.js",
+    "seed": "node mocks/adapter/import.js mocks/adapter/placeholder.json",
+    "smoke": "bash scripts/smoke-test.sh",
+    "build:web": "npm run build -w apps/web"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  }
+}
