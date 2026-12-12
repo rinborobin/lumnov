@@ -20,7 +20,8 @@
     "import": "node mocks/adapter/import.js",
     "seed": "node mocks/adapter/import.js mocks/adapter/placeholder.json",
     "smoke": "bash scripts/smoke-test.sh",
-    "build:web": "npm run build -w apps/web"
+    "build:web": "npm run build -w apps/web",
+    "walkthrough": "npm run walkthrough -w apps/web"
   },
   "devDependencies": {
     "concurrently": "^10.1.0",

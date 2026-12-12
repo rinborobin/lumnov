@@ -1,0 +1,168 @@
+/* ---------- CamDX ledger: the crossings ---------- */
+
+.ledger {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--s4) var(--s4) var(--s5);
+}
+.ledger__header {
+  padding-bottom: var(--s3);
+  border-bottom: 2px solid var(--ink);
+}
+.ledger__header .hint {
+  margin-bottom: var(--s4);
+}
+.ledger__empty {
+  padding: var(--s5) 0;
+}
+
+/* One wire per call: caller ── gate ── GDI. The legend uses the same grid, so they line up. */
+.wire {
+  display: grid;
+  grid-template-columns: 8rem 1fr 26px 1fr 2.5rem;
+  align-items: center;
+}
+.wire__end {
+  font-size: var(--t-small);
+  font-weight: 700;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.wire__end--far {
+  text-align: right;
+}
+.wire__line {
+  height: 2px;
+  background: var(--ink);
+  transform-origin: left center;
+}
+.wire__gate,
+.wire__gate-label {
+  justify-self: center;
+}
+.wire__gate {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: #fff;
+}
+.wire--legend .wire__line {
+  background: var(--line-strong);
+}
+.wire__gate-label {
+  position: relative;
+  z-index: 1;
+  padding: 0 var(--s2);
+  background: var(--card); /* interrupts the line instead of striking through it */
+  font-size: var(--t-small);
+  font-weight: 700;
+  color: var(--royal);
+  white-space: nowrap;
+}
+
+.ledger__rows {
+  display: grid;
+}
+.crossing {
+  padding: var(--s3) 0 var(--s3) var(--s3);
+  border-bottom: 1px solid var(--line);
+  border-left: 4px solid transparent;
+}
+.crossing.is-focused {
+  border-left-color: var(--royal);
+  background: linear-gradient(90deg, var(--royal-wash), transparent 70%);
+}
+.crossing__call {
+  margin-bottom: var(--s2);
+  overflow-wrap: anywhere;
+}
+.crossing__method {
+  font-weight: 700;
+  font-size: var(--t-small);
+}
+.crossing--allowed .wire__gate {
+  background: var(--seal);
+}
+.crossing--denied .wire__gate {
+  background: var(--stamp);
+}
+.crossing--denied .wire__line--in {
+  background: var(--stamp);
+}
+.crossing--denied .wire__line--out {
+  background: repeating-linear-gradient(90deg, var(--line) 0 6px, transparent 6px 12px);
+}
+.crossing__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px var(--s3);
+  margin-top: var(--s2);
+  font-size: var(--t-small);
+  color: var(--ink-2);
+}
+.crossing__outcome {
+  font-weight: 700;
+}
+.crossing__outcome--seal {
+  color: var(--seal);
+}
+.crossing__outcome--stamp {
+  color: var(--stamp);
+}
+.crossing__outcome--amber {
+  color: var(--amber);
+}
+.crossing--reference {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  padding-top: var(--s1);
+  padding-bottom: var(--s1);
+  font-size: var(--t-small);
+  color: var(--ink-2);
+}
+.crossing__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--seal);
+  flex: none;
+}
+.crossing__time {
+  margin-left: auto;
+}
+
+/* New crossings draw their line from the caller to the gate, then on to GDI. */
+.crossing.is-new .wire__line--in {
+  animation: draw 260ms ease-out both;
+}
+.crossing.is-new .wire__gate {
+  animation: appear 160ms ease-out 240ms both;
+}
+.crossing.is-new .wire__line--out {
+  animation: draw 260ms ease-out 380ms both;
+}
+
+@keyframes draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes appear {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+

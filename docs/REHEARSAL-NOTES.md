@@ -122,5 +122,6 @@ In the rehearsal, steps 2 to 5 took a few minutes for two small files.
 
 ## Not done
 
-- The browser walkthrough is a throwaway script, not part of `npm test`.
+- The browser walkthrough (`npm run walkthrough`) needs the stack running and Edge or Chrome, so it
+  is not part of `npm test`.
 - Real authentication, notifications, joining a household from the UI, a full old-commune view (it only sees its residence-book tasks).

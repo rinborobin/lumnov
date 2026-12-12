@@ -1,0 +1,125 @@
+/* App shell: top bar and the stage (three panes on wide screens, tabs otherwise). */
+
+/* ---------- top bar ---------- */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  min-height: var(--topbar-h);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3) var(--s5);
+  padding: var(--s2) var(--s5);
+  background: var(--ink);
+  color: #fff;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s3);
+}
+.brand__name {
+  font-size: var(--t-h3);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+.brand__kh {
+  color: #c9d5f2;
+}
+
+.views {
+  display: flex;
+  gap: var(--s1);
+}
+.views__item {
+  padding: var(--s2) var(--s3);
+  border-radius: var(--radius);
+  color: #dfe6f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+.views__item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+.views__item.is-active {
+  background: var(--card);
+  color: var(--ink);
+}
+
+.demo-controls {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2);
+}
+.demo-controls__label {
+  color: #c9d5f2;
+  font-size: var(--t-small);
+}
+
+/* ---------- stage: three panes on wide screens, one at a time otherwise ---------- */
+
+.stage {
+  padding: var(--s5);
+}
+.pane {
+  min-width: 0;
+}
+.pane + .pane {
+  margin-top: var(--s6);
+}
+.pane__caption {
+  font-size: var(--t-small);
+  font-weight: 700;
+  color: var(--ink-2);
+  margin-bottom: var(--s2);
+}
+
+.stage:not([data-view='stage']) .pane {
+  display: none;
+}
+.stage[data-view='citizen'] .pane--citizen,
+.stage[data-view='officer'] .pane--officer,
+.stage[data-view='camdx'] .pane--ledger {
+  display: block;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+@media (min-width: 1200px) {
+  .stage[data-view='stage'] {
+    display: grid;
+    grid-template-columns: 430px minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: var(--s5);
+    height: calc(100dvh - var(--topbar-h));
+    padding-bottom: 0;
+  }
+  .stage[data-view='stage'] .pane {
+    margin-top: 0;
+    overflow-y: auto;
+    padding-bottom: var(--s5);
+  }
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    padding: var(--s2) var(--s3);
+    gap: var(--s2) var(--s3);
+  }
+  .views__item {
+    padding: var(--s1) var(--s2);
+  }
+  .demo-controls {
+    margin-left: 0;
+  }
+  .demo-controls__label {
+    display: none;
+  }
+  .stage {
+    padding: var(--s3);
+  }
+}

@@ -8,6 +8,7 @@ gateway. No paper relocation letter, no trip back to the old commune.
 npm install
 npm run dev     # everything, then open http://localhost:5173
 npm test        # all tests
+npm run walkthrough   # with npm run dev running: click through the demo in a headless browser
 ```
 
 | Folder | What it is |
@@ -21,6 +22,8 @@ npm test        # all tests
 - How to run and present the demo: [`docs/DEMO.md`](docs/DEMO.md)
 - What the rehearsal taught us, the Day 1 data procedure and open decisions:
   [`docs/REHEARSAL-NOTES.md`](docs/REHEARSAL-NOTES.md)
-- Rules for coding agents: [`CLAUDE.md`](CLAUDE.md)
+- The API the web app uses (backend ↔ frontend contract): [`docs/API.md`](docs/API.md)
+- Frontend structure: [`apps/web/README.md`](apps/web/README.md)
+- Rules for coding agents, and who owns which folders: [`CLAUDE.md`](CLAUDE.md)
 
 All people, ID numbers and addresses in this repo are fake.

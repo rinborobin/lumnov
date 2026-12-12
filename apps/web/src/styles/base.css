@@ -1,0 +1,150 @@
+/* Reset, typography, utilities, bilingual headings. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: var(--t-body);
+  line-height: 1.5;
+}
+
+[lang='km'] {
+  font-family: var(--font-kh);
+  line-height: 1.75; /* room for Khmer subscripts and vowels */
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+ul,
+ol,
+dl,
+dd,
+fieldset {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--s3);
+  top: -100px;
+  z-index: 100;
+  padding: var(--s2) var(--s4);
+  background: var(--card);
+  color: var(--royal);
+}
+.skip-link:focus {
+  top: var(--s3);
+}
+
+.icon {
+  flex: none;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.muted {
+  color: var(--ink-2);
+}
+
+.hint {
+  color: var(--ink-2);
+  font-size: var(--t-small);
+}
+
+.lede {
+  font-size: var(--t-lead);
+  margin-bottom: var(--s5);
+}
+
+.subhead {
+  font-size: var(--t-body);
+  font-weight: 700;
+  margin: var(--s5) 0 var(--s2);
+}
+
+/* ---------- headings: Khmer over English ---------- */
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--s4);
+  text-wrap: balance;
+}
+.heading__kh {
+  font-weight: 600;
+  color: var(--royal);
+  font-size: 1em;
+}
+.heading__en {
+  font-weight: 700;
+  line-height: 1.2;
+}
+.heading--2 {
+  font-size: var(--t-h2);
+}
+.heading--2 .heading__kh {
+  font-size: var(--t-lead);
+}
+.heading--4 {
+  font-size: var(--t-h3);
+  margin-top: var(--s6);
+}
+.heading--4 .heading__kh {
+  font-size: var(--t-body);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+

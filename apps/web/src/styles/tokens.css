@@ -1,0 +1,43 @@
+/* Lumnov: accessible civic style. Royal blue for actions only, seal green and stamp red for
+   outcomes (always with an icon and words), Khmer-first bilingual headings. */
+
+:root {
+  --ink: #0e1a33;
+  --ink-2: #3d4b66;
+  --royal: #1238a8;
+  --royal-dark: #0c2a82;
+  --royal-wash: #e8eefb;
+  --paper: #f4f6fa;
+  --card: #ffffff;
+  --line: #d3dbe8;
+  --line-strong: #a9b6cb;
+  --seal: #17663a;
+  --seal-wash: #e5f3ea;
+  --stamp: #b42318;
+  --stamp-wash: #fbe9e7;
+  --amber: #7a4a00;
+  --amber-wash: #fff3d6;
+
+  --font: 'Atkinson Hyperlegible Next', 'Kantumruy Pro', 'Khmer UI', system-ui, sans-serif;
+  --font-kh: 'Kantumruy Pro', 'Khmer UI', 'Noto Sans Khmer', sans-serif;
+  --font-mono: 'Atkinson Hyperlegible Mono', ui-monospace, 'Cascadia Mono', monospace;
+
+  /* Type scale, ratio 1.25 */
+  --t-small: 0.875rem;
+  --t-body: 1rem;
+  --t-lead: 1.125rem;
+  --t-h3: 1.25rem;
+  --t-h2: 1.5625rem;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+
+  --radius: 8px;
+  --topbar-h: 64px;
+  --focus: 0 0 0 3px var(--card), 0 0 0 6px var(--royal);
+}
+

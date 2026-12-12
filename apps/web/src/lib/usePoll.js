@@ -1,31 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-export class ApiFailure extends Error {
-  constructor(code, message) {
-    super(message);
-    this.code = code;
-  }
-}
-
-// Calls the transfer service (proxied at /api by Vite). Throws ApiFailure on { error != 0 }.
-export async function api(path, { method = 'GET', body } = {}) {
-  let response;
-  try {
-    response = await fetch(`/api${path}`, {
-      method,
-      headers: body ? { 'Content-Type': 'application/json' } : undefined,
-      body: body ? JSON.stringify(body) : undefined,
-    });
-  } catch {
-    throw new ApiFailure(504, 'The transfer service is not answering. Start everything with npm run dev.');
-  }
-  const json = await response.json().catch(() => null);
-  if (!json) throw new ApiFailure(504, 'The transfer service is not answering. Start everything with npm run dev.');
-  if (json.error !== 0) throw new ApiFailure(json.error, json.message);
-  return json.data;
-}
-
-// Loads now and every intervalMs (0 = once). Ignores answers that arrive after deps changed.
+// Loads now and every intervalMs (0 = once). Answers that arrive after deps changed are ignored.
+// Polling keeps the three panes in step without websockets; 2 s is enough for a demo.
 export function usePoll(load, deps, intervalMs = 0) {
   const [state, setState] = useState({ data: null, error: null, loading: true });
   const loadRef = useRef(load);

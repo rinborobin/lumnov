@@ -19,3 +19,6 @@ mocks/adapter/data/*
 
 # Build output
 dist/
+
+# Browser walkthrough screenshots
+apps/web/.walkthrough/

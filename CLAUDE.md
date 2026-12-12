@@ -23,6 +23,7 @@ read-only gateway client (see the seed rules).
 
 ```
 apps/web/                 # React + Vite: citizen phone, commune office, CamDX crossings
+                          #   (src/lib, components, features/*; see apps/web/README.md)
 services/transfer/        # move applications, consent, gateway client, demo controls
 mocks/                    # stand-ins for government systems
   camdx-gateway/          # pretends to be CamDX (X-Road style)
@@ -34,8 +35,25 @@ mocks/                    # stand-ins for government systems
     data/                 # organizer data goes here (git-ignored)
 scripts/
   smoke-test.sh           # curl walkthrough of the exchange (mocks-only setup)
-docs/                     # DEMO.md, REHEARSAL-NOTES.md
+docs/                     # API.md (transfer contract), DEMO.md, REHEARSAL-NOTES.md
 ```
+
+## Team (MVP, 2026-12-12): who owns what
+
+Three developers work in parallel. Stay in your own folders; for a shared file, tell the others
+before you change it.
+
+| Owner | Folders |
+| --- | --- |
+| Backend | `services/transfer/`, `mocks/`, `scripts/`, `docs/API.md` |
+| Citizen frontend | `apps/web/src/features/citizen/` |
+| Officer frontend | `apps/web/src/features/office/` |
+| Shared | `apps/web/src/lib/`, `components/`, `styles/`, `layout/`, `App.jsx`, `features/camdx/`, `features/demo/` |
+
+- `docs/API.md` is the contract between backend and frontends. A backend change to a route, body or
+  response field updates it in the same commit; add fields rather than rename or remove them.
+- One branch per piece of work (`feat/citizen-…`, `feat/office-…`, `feat/transfer-…`), merged into
+  `main` when `npm test` and `npm run walkthrough` pass.
 
 ## Tech stack (do not add other dependencies without asking)
 
@@ -57,6 +75,7 @@ docs/                     # DEMO.md, REHEARSAL-NOTES.md
 - `npm run seed` — load `mocks/adapter/placeholder.json`
 - `bash scripts/smoke-test.sh [--reset]` — mocks-only walkthrough (needs `npm run dev:mocks`)
 - `npm run build:web` — production build of the web app
+- `npm run walkthrough` — click through every scenario in headless Edge/Chrome (needs `npm run dev`)
 
 ## Ports and env (`.env`, copied from `.env.example`)
 
@@ -220,6 +239,7 @@ gateway's code when refused and the provider's code when forwarded.
 
 Runs the move application and makes every registry call through CamDX as
 `CAMBODIA/GOV/MOI/RESIDENCE-TRANSFER`, with `X-Request-Id` = the application id (`MV-0001`).
+Every route, body and response the web app uses: `docs/API.md`.
 
 - States: `DRAFT → SUBMITTED → APPROVED → COMPLETED`; `REJECTED`, `CANCELLED`, `FAILED` (retry).
 - Start needs `consent: true`; then GDI verify (score must be 1) and the current household.
@@ -240,7 +260,9 @@ Runs the move application and makes every registry call through CamDX as
 ## Product: web (port 5173)
 
 React + Vite, proxied to transfer at `/api`. Stage view: citizen phone, commune office, CamDX
-crossings side by side. Design: accessible civic style, royal blue for actions, green/red outcomes
+crossings side by side. Structure and conventions: `apps/web/README.md`. All API calls go through
+`src/lib/transfer.js`; all UI wording for statuses and events is in `src/lib/labels.js`; lists that
+grow (office inbox, residence books, CamDX log) are paginated on the client. Design: accessible civic style, royal blue for actions, green/red outcomes
 always with icon and words, Khmer-first headings (Kantumruy Pro + Atkinson Hyperlegible).
 
 ## Placeholder dataset (`mocks/adapter/placeholder.json`)
